@@ -1,0 +1,845 @@
+{
+  "mod-fase-a-k1": {
+    "goals": {
+      "targetGrades": [
+        1
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu mengenali, membandingkan, dan menyusun urutan bilangan cacah (1–10) serta huruf abjad (A–O) secara runtut sebagai fondasi berpikir algoritmik (urutan/sequence).",
+      "prerequisites": [
+        "Mengenal bentuk angka 1 sampai 10 secara lisan",
+        "Mengenal bentuk huruf A sampai O"
+      ],
+      "objectives": [
+        {
+          "id": "tp-k1-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu mengurutkan bilangan cacah 1–10 dari yang terkecil ke terbesar dengan tepat."
+        },
+        {
+          "id": "tp-k1-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu menyusun potongan huruf abjad A–O secara berurutan tanpa tertukar."
+        },
+        {
+          "id": "tp-k1-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu memeriksa kembali ketepatan urutan simbol secara mandiri pada ujian praktik."
+        }
+      ],
+      "characterValues": [
+        "Teliti",
+        "Mandiri",
+        "Sabar & Tertib"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Konsep urutan (sequence): setiap elemen memiliki posisi sebelum dan sesudah",
+        "Pengurutan bilangan naik (1–5, 3–7, 6–10)",
+        "Pengurutan abjad beruntun (A–E, F–J, K–O)"
+      ],
+      "teacherBriefing": "Untuk siswa Kelas 1 SD, hubungkan konsep urutan dalam koding dengan hal konkret seperti antrean wudhu, anak tangga, atau nomor absen. Hindari istilah teknis rumit; tekankan kebiasaan membaca ulang dari kiri ke kanan sebelum menekan tombol Periksa.",
+      "glossary": [
+        {
+          "term": "Urutan (Sequence)",
+          "meaning": "Susunan angka, huruf, atau langkah yang teratur dari awal sampai akhir."
+        },
+        {
+          "term": "Cek Ulang",
+          "meaning": "Membaca kembali susunan dari kiri ke kanan agar tidak ada yang tertukar."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Unplugged Coding (Tanpa Layar)",
+        "Demonstrasi & Praktik Langsung",
+        "Gamifikasi & Misi Interaktif"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Doa, Permainan Kartu Berbaris & Apersepsi",
+          "teacherAction": "Membuka kelas dengan doa dan membagikan 5 kartu angka acak kepada 5 siswa di depan kelas agar berbaris urut.",
+          "studentAction": "Siswa yang maju mengatur barisan dari angka terkecil; teman lain mengecek bersama."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Latihan Urutan Angka & Abjad + Ujian Praktik 1-on-1",
+          "teacherAction": "Mendemonstrasikan 1 soal di proyektor, lalu membimbing siswa berlatih dan memanggil siswa maju satu per satu ke Stasiun Ujian.",
+          "studentAction": "Menyusun urutan angka 1–10 dan abjad A–O di layar RoboKoding lalu memeriksa hasilnya."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Refleksi, Apresiasi Bintang & Doa Penutup",
+          "teacherAction": "Mengulas huruf/angka yang sering tertukar, memberi apresiasi capaian siswa, dan menutup pelajaran dengan doa.",
+          "studentAction": "Menyebutkan cara mereka memeriksa urutan supaya benar 100%."
+        }
+      ],
+      "differentiation": {
+        "support": "Sediakan strip alfabet A–O dan garis bilangan 1–10 di meja bagi siswa yang masih perlu penguatan visual.",
+        "enrichment": "Tantang siswa yang selesai cepat untuk menyebutkan huruf/angka sebelum dan sesudah secara lisan tanpa melihat papan."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Kartu angka besar 1–10 (permainan unplugged)",
+        "Kartu huruf abjad A–O",
+        "Proyektor / TV kelas dan laptop/tablet siswa"
+      ],
+      "references": [
+        {
+          "label": "Kartu Flashcard Angka & Abjad",
+          "kind": "peraga",
+          "note": "Digunakan 10 menit awal sebelum membuka perangkat digital.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Penilaian formatif dilakukan saat latihan kelas (ketercapaian bintang) dan asesmen sumatif menggunakan Stasiun Ujian Praktik 2 menit di /ujian.",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Ketepatan Mengurutkan Bilangan & Abjad",
+          "needsGuidance": "Lebih dari 2 simbol masih tertukar dan butuh tuntunan penuh.",
+          "developing": "Masih keliru 1–2 posisi namun mampu memperbaiki setelah diarahkan.",
+          "proficient": "Menyusun seluruh angka dan abjad secara tepat dengan mandiri.",
+          "exemplary": "Menyusun tepat pada percobaan pertama dengan teliti dan percaya diri."
+        },
+        {
+          "aspect": "Kemandirian & Ketelitian Pemeriksaan",
+          "needsGuidance": "Menekan tombol kirim tanpa mengecek ulang susunan.",
+          "developing": "Mengecek ulang susunan bila diingatkan guru.",
+          "proficient": "Terbiasa membaca ulang dari awal ke akhir sebelum mengirim.",
+          "exemplary": "Sangat teliti, mampu menjelaskan alasan urutan yang dipilih."
+        }
+      ]
+    }
+  },
+  "mod-fase-a-1": {
+    "goals": {
+      "targetGrades": [
+        2
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu memahami algoritma sederhana sebagai urutan instruksi terstruktur, membaca arah panah pada papan grid, serta melengkapi pola visual berulang.",
+      "prerequisites": [
+        "Membedakan arah atas, bawah, kiri, dan kanan",
+        "Mengenal bentuk dan warna dasar"
+      ],
+      "objectives": [
+        {
+          "id": "tp-a1-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu menjelaskan bahwa robot hanya menjalankan perintah sesuai urutan langkah yang diberikan."
+        },
+        {
+          "id": "tp-a1-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu menyusun rangkaian blok panah (Atas, Bawah, Kiri, Kanan) untuk mengarahkan Bibo ke baterai sambil menghindari rintangan."
+        },
+        {
+          "id": "tp-a1-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu mengenali dan melanjutkan pola warna serta bentuk berulang sederhana."
+        }
+      ],
+      "characterValues": [
+        "Bernalar Kritis",
+        "Teliti",
+        "Pantang Menyerah"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Algoritma: daftar langkah berurutan yang jelas dan tidak ambigu",
+        "Navigasi grid 4 arah absolut (Atas, Bawah, Kiri, Kanan)",
+        "Pengenalan pola (pattern recognition) ABAB dan ABC"
+      ],
+      "teacherBriefing": "Mulailah dengan analogi 'Guru jadi Robot': biarkan siswa memberi perintah arah secara lisan agar guru melangkah ke papan tulis. Dari situ anak langsung paham mengapa satu arah yang salah membuat robot menabrak batu.",
+      "glossary": [
+        {
+          "term": "Algoritma",
+          "meaning": "Urutan langkah-langkah yang jelas untuk menyelesaikan suatu tugas."
+        },
+        {
+          "term": "Pola (Pattern)",
+          "meaning": "Susunan warna, bentuk, atau gambar yang berulang secara teratur."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Unplugged Coding (Tanpa Layar)",
+        "Guided Discovery (Eksplorasi Terbimbing)",
+        "Gamifikasi & Misi Interaktif"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Permainan 'Guru Jadi Robot'",
+          "teacherAction": "Berdiri di ubin lantai dan meminta siswa memberi perintah arah untuk mengambil spidol di meja.",
+          "studentAction": "Menyebutkan perintah langkah demi langkah (maju, kanan, kiri) dan mengamati akibatnya."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Kartu Materi, Misi Robot Grid 4×4 & Kuis Pola",
+          "teacherAction": "Membaca kartu materi bersama, mencontohkan misi pertama, lalu berkeliling memandu siswa yang mengalami tabrakan batu.",
+          "studentAction": "Menyusun blok arah panah untuk Bibo dan menjawab kuis pengenalan pola."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Diskusi Strategi & Refleksi Kelas",
+          "teacherAction": "Menampilkan 1 misi di layar dan mengajak siswa menghitung jumlah blok paling hemat.",
+          "studentAction": "Menceritakan bagian paling seru dan cara memperbaiki arah yang keliru."
+        }
+      ],
+      "differentiation": {
+        "support": "Ajak siswa menunjuk kotak papan satu per satu dengan jari sambil menghitung langkah sebelum menekan tombol blok.",
+        "enrichment": "Minta siswa mencari rute alternatif yang juga mengambil Baut Emas sambil tetap meraih 3 bintang."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Ubin lantai kelas sebagai papan grid 4×4",
+        "Kartu panah cetak (Atas, Bawah, Kiri, Kanan)",
+        "Proyektor kelas & perangkat siswa"
+      ],
+      "references": [
+        {
+          "label": "Kartu Panah Unplugged 4 Arah",
+          "kind": "peraga",
+          "note": "Cocok untuk pemanasan berkelompok 2–3 siswa.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Evaluasi menggunakan cek pemahaman di kartu materi (diagnostik), kuis pola (formatif), serta misi papan grid berintangan (sumatif).",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Menyusun Urutan Blok Arah",
+          "needsGuidance": "Belum dapat menghubungkan arah panah dengan perpindahan kotak.",
+          "developing": "Berhasil mencapai tujuan setelah beberapa kali mencoba dengan petunjuk guru.",
+          "proficient": "Mampu menyusun blok panah hingga tujuan sambil menghindari rintangan.",
+          "exemplary": "Mencapai tujuan sekaligus meraih 3 bintang dengan jumlah langkah optimal."
+        },
+        {
+          "aspect": "Pengenalan Pola Visual",
+          "needsGuidance": "Kesulitan menentukan pola berulang 2 warna.",
+          "developing": "Menjawab pola sederhana dengan bantuan pembacaan berulang.",
+          "proficient": "Tepat melengkapi seluruh pola visual secara mandiri.",
+          "exemplary": "Tepat menjawab dan mampu membuat contoh pola baru sendiri."
+        }
+      ]
+    }
+  },
+  "mod-fase-a-2": {
+    "goals": {
+      "targetGrades": [
+        1,
+        2
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu mengurutkan tahapan kegiatan sehari-hari secara logis serta merancang jalur robot zig-zag melewati beberapa halangan secara terencana.",
+      "prerequisites": [
+        "Telah menyelesaikan modul Langkah Pertama Bibo",
+        "Mampu menggunakan 4 blok arah panah dasar"
+      ],
+      "objectives": [
+        {
+          "id": "tp-a2-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu mengurutkan tahapan rutinitas harian dari awal sampai selesai secara logis."
+        },
+        {
+          "id": "tp-a2-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu mengenali urutan sebab-akibat pada aktivitas sehari-hari."
+        },
+        {
+          "id": "tp-a2-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu merancang jalur belok zig-zag pada papan grid berintangan batu dan lubang."
+        }
+      ],
+      "characterValues": [
+        "Tertib",
+        "Mandiri",
+        "Kreatif"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Urutan rutinitas harian (algoritma kehidupan nyata)",
+        "Perencanaan rute berbelok (zig-zag) sebelum menjalankan program",
+        "Mengumpulkan target bonus sambil tetap mencapai tujuan"
+      ],
+      "teacherBriefing": "Tekankan kepada siswa bahwa algoritma bukan hanya di komputer: memakai sepatu, mencuci tangan, dan berwudhu semuanya mengikuti urutan yang benar. Di papan zig-zag, latih kebiasaan merencanakan 2–3 langkah di depan sebelum menekan Mulai.",
+      "glossary": [
+        {
+          "term": "Rutinitas",
+          "meaning": "Kegiatan yang dilakukan berulang dengan urutan yang sama setiap hari."
+        },
+        {
+          "term": "Rintangan",
+          "meaning": "Kotak batu atau lubang yang tidak boleh dilewati Bibo."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Guided Discovery (Eksplorasi Terbimbing)",
+        "Pair-Coding (Belajar Berpasangan)",
+        "Gamifikasi & Misi Interaktif"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Tebak Urutan Lucu (Kegiatan Terbalik)",
+          "teacherAction": "Menanyakan: 'Apa jadinya kalau pakai sepatu dulu baru kaos kaki?' untuk memantik logika urutan.",
+          "studentAction": "Menertawakan urutan keliru dan membenarkan urutannya secara lisan."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Kuis Rutinitas & Misi Taman Zig-Zag Berpasangan",
+          "teacherAction": "Mengatur siswa berpasangan (1 pengarah, 1 penyusun blok) lalu bergantian peran tiap level.",
+          "studentAction": "Menyelesaikan kartu materi, kuis rutinitas, dan 2 misi zig-zag di Taman Robot."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Berbagi Rute & Refleksi",
+          "teacherAction": "Meminta 2 pasangan menunjukkan rute zig-zag mereka dan mengapresiasi kerja sama.",
+          "studentAction": "Menyebutkan 1 contoh algoritma dalam kegiatan di rumah."
+        }
+      ],
+      "differentiation": {
+        "support": "Izinkan siswa menggambar garis jalur pensil di kertas kotak-kotak kecil sebelum menyusun blok di layar.",
+        "enrichment": "Tantang siswa merancang sendiri 1 soal rutinitas harian 4 langkah di buku tulis untuk ditebak temannya."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Kertas berpetak 4×4 & pensil warna",
+        "Kartu gambar kegiatan sehari-hari (bangun, sikat gigi, sarapan, berangkat)"
+      ],
+      "references": [
+        {
+          "label": "LKPD Mengurutkan Rutinitas Pagi",
+          "kind": "lkpd",
+          "note": "Latihan gunting-tempel urutan kegiatan sebelum sesi perangkat.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Penilaian berfokus pada ketepatan mengurutkan aktivitas logis dan keberhasilan menavigasi jalur zig-zag tanpa menabrak rintangan.",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Logika Urutan Kegiatan",
+          "needsGuidance": "Masih menukar urutan sebab-akibat dasar.",
+          "developing": "Menyusun sebagian besar langkah dengan 1 koreksi.",
+          "proficient": "Mengurutkan seluruh tahapan rutinitas dengan benar.",
+          "exemplary": "Benar sempurna dan mampu menjelaskan alasan tiap tahap."
+        },
+        {
+          "aspect": "Navigasi Jalur Zig-Zag",
+          "needsGuidance": "Sering menabrak batu/lubang di tikungan.",
+          "developing": "Berhasil melewati tikungan dengan beberapa percobaan.",
+          "proficient": "Berhasil mencapai tujuan pada jalur zig-zag dengan rapi.",
+          "exemplary": "Mencapai tujuan sekaligus mengambil Baut Emas dengan 3 bintang."
+        }
+      ]
+    }
+  },
+  "mod-fase-b-1": {
+    "goals": {
+      "targetGrades": [
+        3,
+        4
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu mengenali pola instruksi berulang, menerapkan struktur perulangan (loop) serta navigasi arah relatif, dan melakukan pelacakan kesalahan (debugging) sederhana.",
+      "prerequisites": [
+        "Memahami konsep urutan langkah (sequence)",
+        "Dapat membedakan arah kanan dan kiri dari sudut pandang robot"
+      ],
+      "objectives": [
+        {
+          "id": "tp-b1-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu menyederhanakan perintah Maju berulang menggunakan blok Ulangi (Loop)."
+        },
+        {
+          "id": "tp-b1-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu mengendalikan Bibo dengan perintah relatif (Maju, Belok Kiri, Belok Kanan) pada papan 5×5."
+        },
+        {
+          "id": "tp-b1-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu menemukan dan memperbaiki 1 langkah keliru (bug) dalam daftar program."
+        }
+      ],
+      "characterValues": [
+        "Bernalar Kritis",
+        "Efisien",
+        "Teliti"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Perulangan (Loop): meringkas perintah identik agar kode hemat blok",
+        "Orientasi relatif robot (hadapan N/E/S/W + Belok Kiri / Kanan)",
+        "Debugging: mencari perbedaan antara hasil rencana dan hasil eksekusi"
+      ],
+      "teacherBriefing": "Tantangan utama Kelas 3–4 saat beralih dari panah absolut ke arah relatif adalah perspektif hadapan Bibo. Minta siswa ikut memutar bahu/tubuhnya menghadap arah Bibo agar tidak tertukar antara Belok Kiri dan Belok Kanan.",
+      "glossary": [
+        {
+          "term": "Loop (Perulangan)",
+          "meaning": "Blok perintah untuk mengulang aksi yang sama berkali-kali secara ringkas."
+        },
+        {
+          "term": "Bug & Debugging",
+          "meaning": "Bug adalah kesalahan pada program; debugging adalah proses menemukan dan memperbaikinya."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Unplugged Coding (Tanpa Layar)",
+        "Problem-Based Learning",
+        "Gamifikasi & Misi Interaktif"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Tantangan Menulis Hemat: 'Tepuk 5x'",
+          "teacherAction": "Menulis 'Tepuk, Tepuk, Tepuk, Tepuk, Tepuk' di papan lalu bertanya cara menuliskannya dalam 2 kata saja.",
+          "studentAction": "Menemukan gagasan 'Ulangi 5× Tepuk' sebagai pengantar konsep Loop."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Eksplorasi Loop, Kuis Detektif Bug & Misi 5×5",
+          "teacherAction": "Membahas konsep arah relatif dan debugging, lalu membimbing siswa memanfaatkan tombol Jalankan Langkah demi Langkah saat mencari bug.",
+          "studentAction": "Menyelesaikan kartu materi, misi perulangan, kuis Detektif Bug, dan tantangan akhir."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Bandingkan Program Panjang vs Program Loop",
+          "teacherAction": "Membandingkan 2 solusi siswa (tanpa loop vs dengan loop) untuk menunjukkan efisiensi blok.",
+          "studentAction": "Menyimpulkan kapan blok Ulangi paling berguna dipakai."
+        }
+      ],
+      "differentiation": {
+        "support": "Gunakan figur robot kertas kecil yang diputar di atas meja untuk membantu visualisasi Belok Kiri/Kanan.",
+        "enrichment": "Minta siswa mengoptimalkan program hingga memenuhi target par blok (3 bintang) di semua misi."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Figur/panah kertas penunjuk arah hadap robot",
+        "Papan tulis untuk perbandingan kode panjang vs kode loop",
+        "Laptop/tablet siswa & proyektor"
+      ],
+      "references": [
+        {
+          "label": "Kartu Tantangan Detektif Bug",
+          "kind": "lkpd",
+          "note": "3 cuplikan kode bergambar dengan 1 langkah salah untuk didiskusikan.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Mengukur efisiensi penggunaan blok Ulangi (parSteps), ketepatan arah relatif, serta kemampuan menemukan bug pada kuis dan misi praktik.",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Penerapan Perulangan (Loop)",
+          "needsGuidance": "Masih menyusun perintah Maju satu per satu tanpa memakai blok Ulangi.",
+          "developing": "Memakai blok Ulangi namun jumlah hitungan masih sering berlebih/kurang.",
+          "proficient": "Menerapkan blok Ulangi dengan hitungan tepat sesuai panjang jalur.",
+          "exemplary": "Menggabungkan blok Ulangi & belokan secara paling ringkas meraih 3 bintang."
+        },
+        {
+          "aspect": "Kemampuan Debugging",
+          "needsGuidance": "Menghapus seluruh program saat gagal tanpa mencari titik kesalahannya.",
+          "developing": "Menemukan baris salah setelah dibantu guru menelusuri jejak.",
+          "proficient": "Menemukan dan memperbaiki langkah bug secara mandiri.",
+          "exemplary": "Cepat melacak bug dan menjelaskan mengapa kesalahan itu terjadi."
+        }
+      ]
+    }
+  },
+  "mod-fase-b-2": {
+    "goals": {
+      "targetGrades": [
+        3,
+        4
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu menerapkan dekomposisi untuk memecah rute kompleks menjadi sub-rute terkelola, memperbaiki bug parameter loop, dan mengoptimalkan efisiensi blok.",
+      "prerequisites": [
+        "Telah memahami blok Ulangi (Loop) dan arah relatif",
+        "Mampu melacak bug sederhana"
+      ],
+      "objectives": [
+        {
+          "id": "tp-b2-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu memecah jalur panjang berbentuk L atau U menjadi beberapa sub-langkah sederhana (dekomposisi)."
+        },
+        {
+          "id": "tp-b2-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu menganalisis dan memperbaiki kesalahan jumlah iterasi (angka loop) dalam program."
+        },
+        {
+          "id": "tp-b2-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu merangkai kombinasi beberapa blok Ulangi dan belokan untuk meraih efisiensi par blok."
+        }
+      ],
+      "characterValues": [
+        "Sistematis",
+        "Teliti",
+        "Pantang Menyerah"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Dekomposisi: memecah masalah besar menjadi bagian-bagian kecil",
+        "Parameter loop: dampak perubahan angka ulangan (mis. 3× vs 4×)",
+        "Kombinasi beruntun Loop + Belok + Loop pada papan 5×5"
+      ],
+      "teacherBriefing": "Gunakan analogi 'Makan semangka utuh harus dipotong-potong dulu' untuk menjelaskan dekomposisi. Biasakan siswa membagi lintasan robot menjadi Bagian 1 (lurus pertama), Bagian 2 (belok + lurus kedua), dst.",
+      "glossary": [
+        {
+          "term": "Dekomposisi",
+          "meaning": "Strategi memecah masalah besar yang rumit menjadi bagian-bagian kecil yang mudah diselesaikan."
+        },
+        {
+          "term": "Iterasi",
+          "meaning": "Satu kali putaran pelaksanaan perintah di dalam blok Ulangi."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Problem-Based Learning",
+        "Pair-Coding (Belajar Berpasangan)",
+        "Guided Discovery (Eksplorasi Terbimbing)"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Studi Kasus: Memecah Tugas Besar",
+          "teacherAction": "Menanyakan bagaimana cara membersihkan ruang kelas yang luas agar cepat selesai.",
+          "studentAction": "Menyebutkan pembagian tugas kecil (menyapu, merapikan kursi, menghapus papan)."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Dekomposisi Peta, Audit Bug Loop & Misi Kombinasi",
+          "teacherAction": "Membimbing siswa menandai segmen lurus pada peta 5×5 sebelum menyusun blok Ulangi.",
+          "studentAction": "Mempelajari kartu dekomposisi, menuntaskan kuis bug angka loop, dan menyelesaikan 2 misi loop bertingkat."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Refleksi Efisiensi & Evaluasi",
+          "teacherAction": "Mengevaluasi strategi dekomposisi terbaik dari siswa dan menegaskan manfaat memecah masalah.",
+          "studentAction": "Menjelaskan berapa bagian kecil yang mereka buat untuk menaklukkan peta terakhir."
+        }
+      ],
+      "differentiation": {
+        "support": "Beri spidol warna berbeda pada lembar peta cetak untuk menandai segmen 1, segmen 2, dan segmen 3.",
+        "enrichment": "Minta siswa membandingkan dua rute berbeda di papan dan membuktikan rute mana yang butuh blok paling sedikit."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Lembar peta grid 5×5 cetak & spidol warna (penanda segmen dekomposisi)",
+        "Proyektor & perangkat siswa"
+      ],
+      "references": [
+        {
+          "label": "LKPD Pemetaan Segmen Dekomposisi",
+          "kind": "lkpd",
+          "note": "Membantu siswa membagi rute besar menjadi 3 sub-rute sebelum coding.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Menilai kemampuan memecah lintasan, ketepatan koreksi angka loop, dan efisiensi blok pada misi kombinasi.",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Strategi Dekomposisi & Kombinasi Loop",
+          "needsGuidance": "Bingung memulai saat melihat lintasan panjang bercabang.",
+          "developing": "Mampu memecah lintasan setelah dibantu menandai titik belok.",
+          "proficient": "Mandiri memecah lintasan menjadi segmen loop + belok yang tepat.",
+          "exemplary": "Menyusun kombinasi loop sangat ringkas sesuai parSteps dan meraih 3 bintang."
+        }
+      ]
+    }
+  },
+  "mod-fase-c-1": {
+    "goals": {
+      "targetGrades": [
+        5,
+        6
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu merancang dan menerapkan logika percabangan kondisional (Jika–Maka) berbasis sensor rintangan untuk membangun algoritma robot yang adaptif dan efisien.",
+      "prerequisites": [
+        "Menguasai blok Ulangi (Loop) dan arah relatif",
+        "Memahami konsep dekomposisi lintasan"
+      ],
+      "objectives": [
+        {
+          "id": "tp-c1-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu menjelaskan cara kerja percabangan Jika–Maka (Conditional) berdasarkan pembacaan sensor depan."
+        },
+        {
+          "id": "tp-c1-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu memprediksi arah gerak robot ketika kondisi sensor bernilai benar (ada halangan) atau salah (jalan aman)."
+        },
+        {
+          "id": "tp-c1-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu menyusun program pintar berbasis kombinasi blok Ulangi + Sensor Kondisi pada papan 6×6."
+        }
+      ],
+      "characterValues": [
+        "Bernalar Kritis",
+        "Analitis",
+        "Mandiri"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Logika Kondisional (If–Then): keputusan otomatis berdasarkan kondisi lingkungan",
+        "Sensor rintangan pada robot (Jika Batu → Belok Kanan/Kiri)",
+        "Integrasi Loop Pintar (Repeat + Smart Turn) untuk memangkas jumlah blok"
+      ],
+      "teacherBriefing": "Kaitkan logika Jika–Maka dengan kehidupan sehari-hari Kelas 5–6: 'Jika hujan → pakai payung', 'Jika lampu merah → berhenti'. Tunjukkan bagaimana sensor membuat 1 blok Ulangi Pintar dapat menggantikan banyak blok belok manual.",
+      "glossary": [
+        {
+          "term": "Kondisional (Jika–Maka)",
+          "meaning": "Aturan pengambilan keputusan: jalankan aksi tertentu hanya ketika syaratnya terpenuhi."
+        },
+        {
+          "term": "Sensor",
+          "meaning": "Indra buatan pada robot untuk mendeteksi keadaan di depannya (ada batu/lubang atau aman)."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Unplugged Coding (Tanpa Layar)",
+        "Guided Discovery (Eksplorasi Terbimbing)",
+        "Problem-Based Learning"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Permainan 'Jika–Maka' Cepat Tanggap",
+          "teacherAction": "Memberi aturan: 'JIKA guru angkat tangan kanan, MAKA tepuk sekali; JIKA angkat tangan kiri, MAKA berdiri.'",
+          "studentAction": "Merespons cepat sesuai kondisi yang diamati lalu menyimpulkan pola aturan Jika–Maka."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Simulasi Sensor Kondisi & Misi Papan 6×6",
+          "teacherAction": "Mendemonstrasikan cara membaca log langkah sensor pada panel simulasi RoboKoding.",
+          "studentAction": "Mempelajari kartu materi kondisi, menyelesaikan kuis prediksi sensor, dan menuntaskan misi papan 6×6."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Analisis Algoritma & Refleksi",
+          "teacherAction": "Mengajak siswa menganalisis contoh nyata teknologi sensor (pintu otomatis, lampu jalan, robot penyapu).",
+          "studentAction": "Menjelaskan aturan Jika–Maka yang bekerja pada perangkat sehari-hari."
+        }
+      ],
+      "differentiation": {
+        "support": "Gunakan tabel kondisi dua kolom ('Jika Depan Ada Batu' vs 'Jika Depan Kosong') untuk melacak tiap langkah.",
+        "enrichment": "Tantang siswa meminimalkan total blok di bawah target par menggunakan blok Ulangi Pintar."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Kartu aturan Jika–Maka untuk permainan pemanasan",
+        "Papan tulis untuk diagram alur (flowchart) sederhana",
+        "Proyektor & perangkat siswa"
+      ],
+      "references": [
+        {
+          "label": "Diagram Alur Keputusan (Flowchart) Mini",
+          "kind": "slide",
+          "note": "Visualisasi cabang Ya/Tidak untuk membantu pemahaman sensor.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Mengukur akurasi prediksi kondisi (kuis) serta penerapan blok sensor & loop pintar secara efisien pada papan 6×6.",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Pemahaman & Prediksi Logika Kondisional",
+          "needsGuidance": "Belum dapat membedakan aksi saat kondisi terpenuhi dan tidak terpenuhi.",
+          "developing": "Mampu memprediksi cabang tunggal namun masih ragu saat digabung loop.",
+          "proficient": "Tepat memprediksi dan menerapkan percabangan sensor secara mandiri.",
+          "exemplary": "Merancang algoritma sensor + loop yang sangat ringkas dan mampu menjelaskan alurnya."
+        }
+      ]
+    }
+  },
+  "mod-fase-c-2": {
+    "goals": {
+      "targetGrades": [
+        5,
+        6
+      ],
+      "durationJp": "2 JP (70 menit)",
+      "capaianPembelajaran": "Peserta didik mampu memahami konsep variabel sebagai penyimpan nilai yang berubah, melacak kesalahan logika sensor, dan menyelesaikan tantangan labirin kompleks secara optimal.",
+      "prerequisites": [
+        "Telah menyelesaikan modul Robot Pintar Pengambil Keputusan",
+        "Memahami konsep Loop dan Percabangan Jika–Maka"
+      ],
+      "objectives": [
+        {
+          "id": "tp-c2-1",
+          "code": "TP-1",
+          "statement": "Peserta didik mampu menjelaskan fungsi variabel dan melacak perubahan nilai variabel (skor/energi) di tiap langkah."
+        },
+        {
+          "id": "tp-c2-2",
+          "code": "TP-2",
+          "statement": "Peserta didik mampu melakukan debugging terhadap kondisi sensor dan urutan logika yang keliru."
+        },
+        {
+          "id": "tp-c2-3",
+          "code": "TP-3",
+          "statement": "Peserta didik mampu menyusun solusi labirin 6×6 secara mandiri dengan menggabungkan loop, sensor, dan strategi efisiensi blok."
+        }
+      ],
+      "characterValues": [
+        "Analitis",
+        "Gigih",
+        "Bertanggung Jawab"
+      ]
+    },
+    "materials": {
+      "coreConcepts": [
+        "Variabel: wadah berlabel yang nilainya dapat diperbarui (mis. skor = skor + 10)",
+        "Trace table sederhana untuk melacak nilai variabel & status sensor",
+        "Sintesis algoritma: urutan + perulangan + percabangan pada labirin 6×6"
+      ],
+      "teacherBriefing": "Gunakan analogi 'Kotak Celengan Berlabel' atau 'Papan Skor Futsal' saat menjelaskan variabel: nama label tetap sama ('Skor'), tetapi angka di dalamnya berubah setiap kali terjadi kejadian baru.",
+      "glossary": [
+        {
+          "term": "Variabel",
+          "meaning": "Tempat penyimpanan data berlabel yang nilainya dapat berubah selama program berjalan."
+        },
+        {
+          "term": "Trace (Pelacakan)",
+          "meaning": "Menelusuri jalannya program langkah demi langkah sambil mencatat nilai variabel."
+        }
+      ]
+    },
+    "methods": {
+      "approaches": [
+        "Problem-Based Learning",
+        "Guided Discovery (Eksplorasi Terbimbing)",
+        "Demonstrasi & Praktik Langsung"
+      ],
+      "lessonFlow": [
+        {
+          "stage": "pendahuluan",
+          "durationMinutes": 10,
+          "title": "Simulasi Papan Skor Variabel",
+          "teacherAction": "Menulis kotak berlabel 'SKOR = 0' di papan tulis, lalu mengubah nilainya setiap ada peristiwa (+10, -5, +20).",
+          "studentAction": "Menghitung dan memperbarui isi kotak variabel secara bersama-sama."
+        },
+        {
+          "stage": "inti",
+          "durationMinutes": 45,
+          "title": "Kuis Pelacakan Variabel, Debugging Sensor & Labirin Juara",
+          "teacherAction": "Membimbing siswa membuat coretan pelacakan singkat dan menantang mereka menyelesaikan Labirin Juara 6×6.",
+          "studentAction": "Menyelesaikan kartu materi variabel, 2 kuis analitis, dan tantangan akhir Labirin Juara."
+        },
+        {
+          "stage": "penutup",
+          "durationMinutes": 15,
+          "title": "Presentasi Solusi & Refleksi Akhir Fase C",
+          "teacherAction": "Meminta 2 siswa memaparkan solusi Labirin Juara dan merangkum 4 pilar berpikir komputasional.",
+          "studentAction": "Menyampaikan refleksi pengalaman belajar koding dari urutan hingga variabel."
+        }
+      ],
+      "differentiation": {
+        "support": "Bimbing siswa menuliskan tabel jejak 3 baris (Langkah, Arah Bibo, Nilai Skor) sebelum menjawab kuis.",
+        "enrichment": "Tantang siswa merancang skenario variabel sendiri (mis. nyawa atau koin game) beserta aturan perubahannya."
+      }
+    },
+    "media": {
+      "physicalTools": [
+        "Kotak kecil berlabel 'SKOR' & koin/kartu poin (peraga variabel)",
+        "Kertas coretan trace table",
+        "Proyektor & perangkat siswa"
+      ],
+      "references": [
+        {
+          "label": "Lembar Trace Table Variabel & Sensor",
+          "kind": "lkpd",
+          "note": "Format tabel pelacakan langkah untuk latihan analitis Kelas 5–6.",
+          "url": ""
+        }
+      ]
+    },
+    "evaluation": {
+      "assessmentSummary": "Evaluasi komprehensif akhir Fase C: pelacakan variabel (formatif), debugging logika sensor (formatif), dan tantangan Labirin Juara 6×6 (sumatif).",
+      "passingScore": 75,
+      "rubric": [
+        {
+          "aspect": "Pelacakan Nilai Variabel & Debugging Sensor",
+          "needsGuidance": "Sering keliru menghitung perubahan nilai variabel bertahap.",
+          "developing": "Mampu melacak 2–3 perubahan nilai namun masih keliru saat ada kondisi cabang.",
+          "proficient": "Tepat melacak variabel dan menemukan bug sensor secara sistematis.",
+          "exemplary": "Sangat akurat, cepat, dan mampu membuktikan hasil pelacakan di depan kelas."
+        },
+        {
+          "aspect": "Penyelesaian Labirin Kompleks 6×6",
+          "needsGuidance": "Memerlukan arahan penuh untuk menyusun rute labirin.",
+          "developing": "Berhasil mencapai tujuan tetapi belum memanfaatkan sensor/loop secara efisien.",
+          "proficient": "Menyelesaikan labirin secara mandiri menggunakan kombinasi loop & sensor.",
+          "exemplary": "Menuntaskan labirin dengan blok paling efisien meraih 3 bintang penuh."
+        }
+      ]
+    }
+  }
+}

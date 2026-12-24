@@ -1,0 +1,96 @@
+[
+  {
+    "id": "mod-fase-a-k1",
+    "slug": "urutan-abjad-dan-angka-kelas-1",
+    "phase": "A",
+    "title": "Urutan Abjad & Angka (Kelas 1)",
+    "description": "Latihan dasar dan Ujian Praktik Kelas 1 SD: mengurutkan huruf abjad (A–O) dan angka (1–10) dengan benar!",
+    "orderIndex": 1,
+    "icon": "sparkles",
+    "accessTier": "free",
+    "freeForGrades": [
+      1
+    ],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-a-1",
+    "slug": "langkah-pertama-bibo",
+    "phase": "A",
+    "title": "Langkah Pertama Bibo",
+    "description": "Belajar menyusun urutan langkah, membaca arah panah, dan melengkapi pola seru bersama Bibo!",
+    "orderIndex": 2,
+    "icon": "compass",
+    "accessTier": "free",
+    "freeForGrades": [
+      2
+    ],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-a-2",
+    "slug": "taman-pola-dan-rutinitas",
+    "phase": "A",
+    "title": "Taman Pola & Rutinitas Bibo",
+    "description": "Mengurutkan kegiatan sehari-hari, menebak pola bentuk, dan menaklukkan jalur zig-zag di taman robot!",
+    "orderIndex": 3,
+    "icon": "sparkles",
+    "accessTier": "pro",
+    "freeForGrades": [],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-b-1",
+    "slug": "perulangan-dan-detektif-bug",
+    "phase": "B",
+    "title": "Kekuatan Perulangan & Detektif Bug",
+    "description": "Hemat tenaga dengan blok Ulangi (loop) dan jadi detektif hebat yang menemukan langkah keliru!",
+    "orderIndex": 1,
+    "icon": "repeat",
+    "accessTier": "free",
+    "freeForGrades": [
+      3,
+      4
+    ],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-b-2",
+    "slug": "dekomposisi-dan-loop-bertingkat",
+    "phase": "B",
+    "title": "Dekomposisi & Misi Loop Hebat",
+    "description": "Pecah rute besar jadi langkah kecil, gabungkan blok Ulangi + belokan, dan perbaiki bug angka loop!",
+    "orderIndex": 2,
+    "icon": "layers",
+    "accessTier": "pro",
+    "freeForGrades": [],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-c-1",
+    "slug": "robot-pintar-pengambil-keputusan",
+    "phase": "C",
+    "title": "Robot Pintar Pengambil Keputusan",
+    "description": "Latih Bibo berpikir dengan logika Jika–Maka dan raih 3 bintang dengan langkah paling efisien!",
+    "orderIndex": 1,
+    "icon": "cpu",
+    "accessTier": "free",
+    "freeForGrades": [
+      5,
+      6
+    ],
+    "isPublished": true
+  },
+  {
+    "id": "mod-fase-c-2",
+    "slug": "variabel-skor-dan-labirin-juara",
+    "phase": "C",
+    "title": "Variabel, Skor & Labirin Juara",
+    "description": "Kenali variabel penyimpan skor, latih debugging sensor, dan taklukkan tantangan akhir labirin pintar!",
+    "orderIndex": 2,
+    "icon": "trophy",
+    "accessTier": "pro",
+    "freeForGrades": [],
+    "isPublished": true
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "plan-murid-pro",
+    "code": "murid-pro",
+    "targetRole": "parent",
+    "name": "Murid Pro",
+    "description": "Satu paket lengkap untuk murid SD Kelas 1-6: buka seluruh modul petualangan koding, Tanya Bibo, dan Bibo Coach.",
+    "priceIdr": 20000,
+    "durationDays": 30,
+    "maxStudents": 1,
+    "featuresJson": [
+      "Terbuka seluruh modul dan misi SD Kelas 1-6 (Fase A, B, dan C)",
+      "Akses penuh Tanya Bibo dan Bibo Coach saat kesulitan",
+      "Suara Natural Bibo HD untuk membacakan materi dan petunjuk",
+      "Simpan progres bintang, lencana, dan lanjutkan di perangkat lain"
+    ],
+    "badgeLabel": "Paket Murid",
+    "orderIndex": 1,
+    "isActive": true
+  }
+]

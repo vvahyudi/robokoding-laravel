@@ -1,0 +1,196 @@
+{
+  "lvl-k1-angka-1": {
+    "objectiveIds": [
+      "tp-k1-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-k1-angka-2": {
+    "objectiveIds": [
+      "tp-k1-1"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-k1-angka-3": {
+    "objectiveIds": [
+      "tp-k1-1",
+      "tp-k1-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-k1-abjad-1": {
+    "objectiveIds": [
+      "tp-k1-2"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-k1-abjad-2": {
+    "objectiveIds": [
+      "tp-k1-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-k1-abjad-3": {
+    "objectiveIds": [
+      "tp-k1-2",
+      "tp-k1-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-a-1": {
+    "objectiveIds": [
+      "tp-a1-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-a-2": {
+    "objectiveIds": [
+      "tp-a1-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-a-3": {
+    "objectiveIds": [
+      "tp-a1-3"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-a-4": {
+    "objectiveIds": [
+      "tp-a1-1",
+      "tp-a1-2"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-a-5": {
+    "objectiveIds": [
+      "tp-a2-1",
+      "tp-a2-2"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-a-6": {
+    "objectiveIds": [
+      "tp-a2-1",
+      "tp-a2-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-a-7": {
+    "objectiveIds": [
+      "tp-a2-3"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-a-8": {
+    "objectiveIds": [
+      "tp-a2-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-b-1": {
+    "objectiveIds": [
+      "tp-b1-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-b-2": {
+    "objectiveIds": [
+      "tp-b1-1",
+      "tp-b1-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-b-3": {
+    "objectiveIds": [
+      "tp-b1-3"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-b-4": {
+    "objectiveIds": [
+      "tp-b1-1",
+      "tp-b1-2",
+      "tp-b1-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-b-5": {
+    "objectiveIds": [
+      "tp-b2-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-b-6": {
+    "objectiveIds": [
+      "tp-b2-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-b-7": {
+    "objectiveIds": [
+      "tp-b2-1",
+      "tp-b2-3"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-b-8": {
+    "objectiveIds": [
+      "tp-b2-1",
+      "tp-b2-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-c-1": {
+    "objectiveIds": [
+      "tp-c1-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-c-2": {
+    "objectiveIds": [
+      "tp-c1-1",
+      "tp-c1-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-c-3": {
+    "objectiveIds": [
+      "tp-c1-3"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-c-4": {
+    "objectiveIds": [
+      "tp-c1-2",
+      "tp-c1-3"
+    ],
+    "assessmentRole": "summative"
+  },
+  "lvl-c-5": {
+    "objectiveIds": [
+      "tp-c2-1"
+    ],
+    "assessmentRole": "diagnostic"
+  },
+  "lvl-c-6": {
+    "objectiveIds": [
+      "tp-c2-1",
+      "tp-c2-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-c-7": {
+    "objectiveIds": [
+      "tp-c2-2"
+    ],
+    "assessmentRole": "formative"
+  },
+  "lvl-c-8": {
+    "objectiveIds": [
+      "tp-c2-2",
+      "tp-c2-3"
+    ],
+    "assessmentRole": "summative"
+  }
+}

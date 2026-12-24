@@ -1,0 +1,2007 @@
+[
+  {
+    "id": "lvl-k1-angka-1",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 1,
+    "title": "Urutkan Angka 1 sampai 5",
+    "type": "quiz",
+    "instruction": "Ketuk kartu angka satu per satu mulai dari angka paling kecil (1) sampai angka paling besar (5)!",
+    "hint": "Mulai dari Angka 1, lalu 2, 3, 4, dan terakhir 5!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Yuk urutkan angka dari 1 sampai 5 dengan benar:",
+      "steps": [
+        {
+          "id": "n-4",
+          "label": "Angka 4",
+          "emoji": "4️⃣"
+        },
+        {
+          "id": "n-1",
+          "label": "Angka 1",
+          "emoji": "1️⃣"
+        },
+        {
+          "id": "n-5",
+          "label": "Angka 5",
+          "emoji": "5️⃣"
+        },
+        {
+          "id": "n-2",
+          "label": "Angka 2",
+          "emoji": "2️⃣"
+        },
+        {
+          "id": "n-3",
+          "label": "Angka 3",
+          "emoji": "3️⃣"
+        }
+      ],
+      "correctOrder": [
+        "n-1",
+        "n-2",
+        "n-3",
+        "n-4",
+        "n-5"
+      ],
+      "explanation": "Pintar sekali! Urutan angka yang benar adalah 1, 2, 3, 4, lalu 5!"
+    }
+  },
+  {
+    "id": "lvl-k1-angka-2",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 2,
+    "title": "Urutkan Angka 6 sampai 10",
+    "type": "quiz",
+    "instruction": "Ketuk kartu angka mulai dari angka paling kecil (6) sampai angka paling besar (10)!",
+    "hint": "Mulai dari Angka 6, lalu 7, 8, 9, dan terakhir 10!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Yuk urutkan angka dari 6 sampai 10 dengan benar:",
+      "steps": [
+        {
+          "id": "n-9",
+          "label": "Angka 9",
+          "emoji": "9️⃣"
+        },
+        {
+          "id": "n-6",
+          "label": "Angka 6",
+          "emoji": "6️⃣"
+        },
+        {
+          "id": "n-10",
+          "label": "Angka 10",
+          "emoji": "🔟"
+        },
+        {
+          "id": "n-7",
+          "label": "Angka 7",
+          "emoji": "7️⃣"
+        },
+        {
+          "id": "n-8",
+          "label": "Angka 8",
+          "emoji": "8️⃣"
+        }
+      ],
+      "correctOrder": [
+        "n-6",
+        "n-7",
+        "n-8",
+        "n-9",
+        "n-10"
+      ],
+      "explanation": "Hebat! Urutan angka dari 6 sampai 10 adalah 6, 7, 8, 9, lalu 10!"
+    }
+  },
+  {
+    "id": "lvl-k1-angka-3",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 3,
+    "title": "Urutkan Angka 3 sampai 7",
+    "type": "quiz",
+    "instruction": "Perhatikan angkanya baik-baik! Urutkan mulai dari angka paling kecil (3) sampai angka paling besar (7)!",
+    "hint": "Cari angka paling kecil dulu yaitu Angka 3, lalu lanjutkan berurutan sampai 7!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Urutkan kartu angka berikut dari yang terkecil (3 sampai 7):",
+      "steps": [
+        {
+          "id": "n-6",
+          "label": "Angka 6",
+          "emoji": "6️⃣"
+        },
+        {
+          "id": "n-3",
+          "label": "Angka 3",
+          "emoji": "3️⃣"
+        },
+        {
+          "id": "n-7",
+          "label": "Angka 7",
+          "emoji": "7️⃣"
+        },
+        {
+          "id": "n-4",
+          "label": "Angka 4",
+          "emoji": "4️⃣"
+        },
+        {
+          "id": "n-5",
+          "label": "Angka 5",
+          "emoji": "5️⃣"
+        }
+      ],
+      "correctOrder": [
+        "n-3",
+        "n-4",
+        "n-5",
+        "n-6",
+        "n-7"
+      ],
+      "explanation": "Keren sekali! Kamu teliti mengurutkan 3, 4, 5, 6, dan 7!"
+    }
+  },
+  {
+    "id": "lvl-k1-abjad-1",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 4,
+    "title": "Urutkan Abjad A sampai E",
+    "type": "quiz",
+    "instruction": "Ketuk kartu huruf sesuai urutan abjad mulai dari huruf A sampai huruf E!",
+    "hint": "Nyanyikan lagu ABC pelan-pelan: A, B, C, D, lalu E!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Yuk susun huruf abjad dari A sampai E secara berurutan:",
+      "steps": [
+        {
+          "id": "h-d",
+          "label": "Huruf D",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-a",
+          "label": "Huruf A",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-e",
+          "label": "Huruf E",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-b",
+          "label": "Huruf B",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-c",
+          "label": "Huruf C",
+          "emoji": "🔤"
+        }
+      ],
+      "correctOrder": [
+        "h-a",
+        "h-b",
+        "h-c",
+        "h-d",
+        "h-e"
+      ],
+      "explanation": "Luar biasa! Urutan abjad yang tepat adalah A, B, C, D, lalu E!"
+    }
+  },
+  {
+    "id": "lvl-k1-abjad-2",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 5,
+    "title": "Urutkan Abjad F sampai J",
+    "type": "quiz",
+    "instruction": "Lanjutkan urutan abjad! Ketuk kartu huruf mulai dari huruf F sampai huruf J!",
+    "hint": "Setelah E adalah F, lalu G, H, I, dan J!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Yuk susun huruf abjad dari F sampai J secara berurutan:",
+      "steps": [
+        {
+          "id": "h-i",
+          "label": "Huruf I",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-f",
+          "label": "Huruf F",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-j",
+          "label": "Huruf J",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-g",
+          "label": "Huruf G",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-h",
+          "label": "Huruf H",
+          "emoji": "🔤"
+        }
+      ],
+      "correctOrder": [
+        "h-f",
+        "h-g",
+        "h-h",
+        "h-i",
+        "h-j"
+      ],
+      "explanation": "Hebat sekali! Urutan abjad dari F sampai J adalah F, G, H, I, lalu J!"
+    }
+  },
+  {
+    "id": "lvl-k1-abjad-3",
+    "moduleId": "mod-fase-a-k1",
+    "phase": "A",
+    "orderIndex": 6,
+    "title": "Urutkan Abjad K sampai O",
+    "type": "quiz",
+    "instruction": "Ketuk kartu huruf sesuai urutan abjad mulai dari huruf K sampai huruf O!",
+    "hint": "Ingat urutan lagunya: K, L, M, N, lalu O!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Yuk susun huruf abjad dari K sampai O secara berurutan:",
+      "steps": [
+        {
+          "id": "h-n",
+          "label": "Huruf N",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-k",
+          "label": "Huruf K",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-o",
+          "label": "Huruf O",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-l",
+          "label": "Huruf L",
+          "emoji": "🔤"
+        },
+        {
+          "id": "h-m",
+          "label": "Huruf M",
+          "emoji": "🔤"
+        }
+      ],
+      "correctOrder": [
+        "h-k",
+        "h-l",
+        "h-m",
+        "h-n",
+        "h-o"
+      ],
+      "explanation": "Pintar sekali! Urutan abjad dari K sampai O adalah K, L, M, N, lalu O!"
+    }
+  },
+  {
+    "id": "lvl-a-1",
+    "moduleId": "mod-fase-a-1",
+    "phase": "A",
+    "orderIndex": 1,
+    "title": "Apa Itu Urutan Langkah?",
+    "type": "lesson",
+    "instruction": "Yuk kenalan sama cara kerja robot! Baca atau dengarkan 3 kartu cerita dari Bibo.",
+    "hint": "Tekan tombol Berikutnya sampai kartu terakhir, lalu jawab pertanyaan singkatnya!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "a1-c1",
+          "title": "Halo! Aku Bibo si Robot!",
+          "body": "Robot tidak bisa menebak sendiri. Aku butuh petunjuk langkah demi langkah supaya bisa jalan dengan benar.",
+          "illustration": "robot-star",
+          "biboMood": "happy",
+          "callout": "Urutan langkah yang jelas disebut Algoritma!"
+        },
+        {
+          "id": "a1-c2",
+          "title": "Seperti Membuat Roti Panggang",
+          "body": "Kalau mau makan roti, kita ambil roti dulu, oles selai, baru dimakan. Tidak boleh terbalik ya!",
+          "illustration": "sequence",
+          "biboMood": "thinking",
+          "callout": "Langkah 1 → Langkah 2 → Langkah 3 harus berurutan."
+        },
+        {
+          "id": "a1-c3",
+          "title": "Panah Arah Bibo",
+          "body": "Di petualangan ini, kamu cukup mengetuk panah Atas, Bawah, Kiri, atau Kanan untuk memandu Bibo menuju baterai!",
+          "illustration": "arrows",
+          "biboMood": "cheering",
+          "callout": "Satu panah = satu kotak langkah Bibo."
+        }
+      ],
+      "quickCheck": {
+        "question": "Apa yang harus dilakukan SEBELUM mengoles selai pada roti?",
+        "options": [
+          {
+            "id": "opt-1",
+            "label": "Ambil rotinya dulu",
+            "emoji": "🍞"
+          },
+          {
+            "id": "opt-2",
+            "label": "Langsung cuci piring",
+            "emoji": "🍽️"
+          },
+          {
+            "id": "opt-3",
+            "label": "Tidur siang",
+            "emoji": "😴"
+          }
+        ],
+        "correctOptionId": "opt-1",
+        "successFeedback": "Hebat sekali! Urutan yang benar dimulai dengan mengambil roti dulu!",
+        "retryFeedback": "Hehe, belum tepat! Coba pikirkan langkah paling awal sebelum mengoles selai."
+      }
+    }
+  },
+  {
+    "id": "lvl-a-2",
+    "moduleId": "mod-fase-a-1",
+    "phase": "A",
+    "orderIndex": 2,
+    "title": "Ambil Baterai Pertama",
+    "type": "grid_puzzle",
+    "instruction": "Bantu Bibo jalan ke kanan lalu belok ke atas untuk mengambil Baterai Energi!",
+    "hint": "Coba ketuk Kanan 3 kali, lalu ketuk Atas 1 kali. Tekan Mulai!",
+    "parSteps": 4,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 4,
+      "commandMode": "arrows",
+      "start": {
+        "x": 0,
+        "y": 2,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 3,
+        "y": 1
+      },
+      "goalKind": "battery",
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": false,
+      "allowConditional": false,
+      "maxBlocks": 10
+    }
+  },
+  {
+    "id": "lvl-a-3",
+    "moduleId": "mod-fase-a-1",
+    "phase": "A",
+    "orderIndex": 3,
+    "title": "Pola Warna & Panah Bibo",
+    "type": "quiz",
+    "instruction": "Amati pola warna dengan teliti, lalu pilih gambar yang tepat untuk melengkapinya!",
+    "hint": "Sebutkan polanya pelan-pelan: Biru, Kuning, Biru, Kuning... habis ini apa ya?",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "visual_choice",
+      "questions": [
+        {
+          "id": "qa-1",
+          "prompt": "Warna apa yang melengkapi lampu robot Bibo berikutnya?",
+          "visualSequence": [
+            {
+              "label": "Biru",
+              "color": "#38BDF8",
+              "shape": "circle"
+            },
+            {
+              "label": "Kuning",
+              "color": "#FBBF24",
+              "shape": "star"
+            },
+            {
+              "label": "Biru",
+              "color": "#38BDF8",
+              "shape": "circle"
+            },
+            {
+              "label": "Kuning",
+              "color": "#FBBF24",
+              "shape": "star"
+            },
+            {
+              "label": "?",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "biru",
+              "label": "Lingkaran Biru",
+              "emoji": "🔵",
+              "color": "#38BDF8"
+            },
+            {
+              "id": "hijau",
+              "label": "Kotak Hijau",
+              "emoji": "🟩",
+              "color": "#10B981"
+            },
+            {
+              "id": "kuning",
+              "label": "Bintang Kuning",
+              "emoji": "⭐",
+              "color": "#FBBF24"
+            }
+          ],
+          "correctOptionId": "biru",
+          "explanation": "Benar! Polanya bergantian Biru lalu Kuning, jadi setelah Kuning adalah Lingkaran Biru!"
+        },
+        {
+          "id": "qa-2",
+          "prompt": "Lihat arah panah Bibo. Panah mana yang datang selanjutnya?",
+          "visualSequence": [
+            {
+              "label": "Kanan",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "Kanan",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "Atas",
+              "color": "#10B981",
+              "shape": "arrow-up"
+            },
+            {
+              "label": "Kanan",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "Kanan",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "?",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "atas",
+              "label": "Panah Atas",
+              "emoji": "⬆️"
+            },
+            {
+              "id": "bawah",
+              "label": "Panah Bawah",
+              "emoji": "⬇️"
+            },
+            {
+              "id": "kiri",
+              "label": "Panah Kiri",
+              "emoji": "⬅️"
+            }
+          ],
+          "correctOptionId": "atas",
+          "explanation": "Keren! Setiap 2 kali Kanan diikuti 1 kali Atas. Kamu jago membaca pola!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lvl-a-4",
+    "moduleId": "mod-fase-a-1",
+    "phase": "A",
+    "orderIndex": 4,
+    "title": "Hindari Batu Menuju Bintang",
+    "type": "grid_puzzle",
+    "instruction": "Hati-hati ada batu besar di depan Bibo! Naik dulu, ambil Baut Emas, lalu menuju Bintang!",
+    "hint": "Mulai dengan 1 langkah Atas, lalu 2 langkah Kanan, 2 langkah Atas, dan 1 langkah Kanan.",
+    "parSteps": 6,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 4,
+      "commandMode": "arrows",
+      "start": {
+        "x": 0,
+        "y": 3,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 3,
+        "y": 0
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 2,
+        "y": 2
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "hole"
+        }
+      ],
+      "allowRepeat": false,
+      "allowConditional": false,
+      "maxBlocks": 12
+    }
+  },
+  {
+    "id": "lvl-a-5",
+    "moduleId": "mod-fase-a-2",
+    "phase": "A",
+    "orderIndex": 1,
+    "title": "Mencari Pola di Sekitar Kita",
+    "type": "lesson",
+    "instruction": "Ternyata pola ada di mana-mana! Yuk pelajari rahasia pola dan rutinitas bersama Bibo.",
+    "hint": "Baca 3 kartu singkat ini lalu jawab cek pemahaman di akhir!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "a5-c1",
+          "title": "Apa Itu Pola?",
+          "body": "Pola adalah sesuatu yang berulang dengan teratur. Misalnya siang lalu malam, siang lalu malam lagi!",
+          "illustration": "robot-star",
+          "biboMood": "happy",
+          "callout": "Mengenali pola membuat kita bisa menebak langkah berikutnya!"
+        },
+        {
+          "id": "a5-c2",
+          "title": "Rutinitas Pagi Juga Algoritma",
+          "body": "Bangun tidur, sikat gigi, sarapan, lalu berangkat sekolah. Itu adalah urutan langkah yang kita lakukan setiap pagi!",
+          "illustration": "steps",
+          "biboMood": "thinking",
+          "callout": "Urutan yang rapi membuat hari kita lebih lancar."
+        },
+        {
+          "id": "a5-c3",
+          "title": "Jalan Zig-Zag di Taman",
+          "body": "Kalau ada batu menghalangi jalan lurus, kita bisa membelok zig-zag: Bawah, Kanan, Bawah, Kanan!",
+          "illustration": "arrows",
+          "biboMood": "cheering",
+          "callout": "Amati kotak kosongnya satu per satu sebelum mengetuk panah!"
+        }
+      ],
+      "quickCheck": {
+        "question": "Manakah contoh pola yang berulang dengan teratur?",
+        "options": [
+          {
+            "id": "p-1",
+            "label": "Merah, Biru, Merah, Biru",
+            "emoji": "🔴🔵"
+          },
+          {
+            "id": "p-2",
+            "label": "Warna acak tanpa aturan",
+            "emoji": "🎨"
+          },
+          {
+            "id": "p-3",
+            "label": "Satu bola saja",
+            "emoji": "⚽"
+          }
+        ],
+        "correctOptionId": "p-1",
+        "successFeedback": "Tepat sekali! Merah–Biru yang berulang teratur adalah sebuah pola!",
+        "retryFeedback": "Coba lihat lagi ya! Pola selalu memiliki susunan yang berulang teratur."
+      }
+    }
+  },
+  {
+    "id": "lvl-a-6",
+    "moduleId": "mod-fase-a-2",
+    "phase": "A",
+    "orderIndex": 2,
+    "title": "Urutkan Pagi Ceria Bibo",
+    "type": "quiz",
+    "instruction": "Bantu Bibo menyusun urutan kegiatan pagi sebelum berangkat ke Sekolah Robot!",
+    "hint": "Mulai dari bangun tidur dulu, lalu bersiap-siap sebelum berangkat ke sekolah.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Ketuk 4 kartu kegiatan pagi Bibo mulai dari yang paling pertama dilakukan:",
+      "steps": [
+        {
+          "id": "pagi-1",
+          "label": "Bangun tidur dan rapikan kasur",
+          "emoji": "☀️"
+        },
+        {
+          "id": "pagi-2",
+          "label": "Mandi dan gosok gigi bersih",
+          "emoji": "🪥"
+        },
+        {
+          "id": "pagi-3",
+          "label": "Sarapan roti dan minum susu",
+          "emoji": "🥛"
+        },
+        {
+          "id": "pagi-4",
+          "label": "Berangkat ke Sekolah Robot!",
+          "emoji": "🎒"
+        }
+      ],
+      "correctOrder": [
+        "pagi-1",
+        "pagi-2",
+        "pagi-3",
+        "pagi-4"
+      ],
+      "explanation": "Wah, rapi sekali! Urutan kegiatan pagi yang teratur itu sama seperti algoritma komputer!"
+    }
+  },
+  {
+    "id": "lvl-a-7",
+    "moduleId": "mod-fase-a-2",
+    "phase": "A",
+    "orderIndex": 3,
+    "title": "Jalur Zig-Zag Taman Robot",
+    "type": "grid_puzzle",
+    "instruction": "Lewati jalur zig-zag di Taman Robot! Ambil Baut Emas di tengah lalu raih Baterai di pojok kanan bawah.",
+    "hint": "Coba susun: Bawah, Kanan, Bawah (dapat baut!), Kanan, Kanan, lalu Bawah!",
+    "parSteps": 6,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 4,
+      "commandMode": "arrows",
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 3,
+        "y": 3
+      },
+      "goalKind": "battery",
+      "bonus": {
+        "x": 1,
+        "y": 2
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 0,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "kind": "hole"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": false,
+      "allowConditional": false,
+      "maxBlocks": 12
+    }
+  },
+  {
+    "id": "lvl-a-8",
+    "moduleId": "mod-fase-a-2",
+    "phase": "A",
+    "orderIndex": 4,
+    "title": "Misi Bintang Puncak Menara",
+    "type": "grid_puzzle",
+    "instruction": "Misi terakhir Fase A! Naik ke pojok kanan atas untuk mengambil Baut Emas, lalu meluncur ke kiri menuju Bintang Emas!",
+    "hint": "Ketuk Atas 3 kali sampai pojok kanan atas, lalu ketuk Kiri 3 kali menuju Bintang!",
+    "parSteps": 6,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 4,
+      "commandMode": "arrows",
+      "start": {
+        "x": 3,
+        "y": 3,
+        "dir": "W"
+      },
+      "goal": {
+        "x": 0,
+        "y": 0
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 3,
+        "y": 0
+      },
+      "obstacles": [
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "hole"
+        }
+      ],
+      "allowRepeat": false,
+      "allowConditional": false,
+      "maxBlocks": 12
+    }
+  },
+  {
+    "id": "lvl-b-1",
+    "moduleId": "mod-fase-b-1",
+    "phase": "B",
+    "orderIndex": 1,
+    "title": "Kenalan dengan Loop (Ulangi)",
+    "type": "lesson",
+    "instruction": "Capek mengetuk tombol Maju berkali-kali? Yuk pelajari jurus hemat blok bernama Loop!",
+    "hint": "Baca 3 kartu dari Bibo lalu selesaikan tantangan kilat di akhir.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "b1-c1",
+          "title": "Kenapa Perlu Blok Ulangi?",
+          "body": "Jika Bibo harus maju 4 kotak lurus, kita bisa mengetuk Maju 4 kali. Tapi ada cara yang jauh lebih ringkas dan rapi!",
+          "illustration": "loop",
+          "biboMood": "happy",
+          "callout": "Loop = menjalankan perintah yang sama berulang kali."
+        },
+        {
+          "id": "b1-c2",
+          "title": "Cukup 1 Blok Ulangi 4x!",
+          "body": "Dengan blok 'Ulangi 4x [Maju]', Bibo otomatis melangkah maju 4 kotak hanya dari 1 blok perintah saja.",
+          "illustration": "battery",
+          "biboMood": "cheering",
+          "callout": "Lebih sedikit blok = program lebih cepat & 3 bintang!"
+        },
+        {
+          "id": "b1-c3",
+          "title": "Apa Itu Bug & Debugging?",
+          "body": "Terkadang ada 1 perintah yang salah arah sehingga Bibo menabrak batu. Kesalahan dalam kode disebut 'Bug', dan memperbaikinya disebut 'Debugging'!",
+          "illustration": "bug",
+          "biboMood": "thinking",
+          "callout": "Jangan takut salah — programmer hebat suka berburu bug!"
+        }
+      ],
+      "quickCheck": {
+        "question": "Bibo ingin melangkah lurus 4 kotak ke depan. Blok mana yang paling hemat?",
+        "options": [
+          {
+            "id": "opt-loop",
+            "label": "Ulangi 4x [Maju]",
+            "emoji": "🔁"
+          },
+          {
+            "id": "opt-turn",
+            "label": "Belok Kiri 4 kali",
+            "emoji": "↩️"
+          },
+          {
+            "id": "opt-one",
+            "label": "Maju 1 kali saja",
+            "emoji": "⬆️"
+          }
+        ],
+        "correctOptionId": "opt-loop",
+        "successFeedback": "Tepat sekali! Satu blok Ulangi 4x [Maju] langsung membawa Bibo maju 4 kotak!",
+        "retryFeedback": "Ups, coba cek lagi! Kita butuh perintah yang membuat Bibo maju 4 kotak dengan ringkas."
+      }
+    }
+  },
+  {
+    "id": "lvl-b-2",
+    "moduleId": "mod-fase-b-1",
+    "phase": "B",
+    "orderIndex": 2,
+    "title": "Lorong Lurus Pakai Loop",
+    "type": "grid_puzzle",
+    "instruction": "Bibo harus melewati lorong panjang untuk mengambil Baut Emas dan Baterai. Pakai blok Ulangi supaya cukup 1 blok!",
+    "hint": "Pilih angka 4x pada pembuat Loop, lalu ketuk 'Ulangi 4x [Maju]'!",
+    "parSteps": 1,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 5,
+      "commandMode": "relative",
+      "start": {
+        "x": 0,
+        "y": 2,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 4,
+        "y": 2
+      },
+      "goalKind": "battery",
+      "bonus": {
+        "x": 2,
+        "y": 2
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": false,
+      "maxBlocks": 8
+    }
+  },
+  {
+    "id": "lvl-b-3",
+    "moduleId": "mod-fase-b-1",
+    "phase": "B",
+    "orderIndex": 3,
+    "title": "Detektif Bug: Program Pagi Bibo",
+    "type": "quiz",
+    "instruction": "Bibo ingin berjalan lurus 3 kotak ke kanan, belok kanan ke bawah, lalu maju 2 kotak ke baterai. Ada 1 langkah yang salah (bug). Ketuk langkah yang salah itu!",
+    "hint": "Bibo harus belok kanan agar menghadap ke bawah. Periksa langkah ke-2!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "find_bug",
+      "prompt": "Temukan 1 blok perintah yang membuat Bibo malah belok ke arah yang salah!",
+      "goalSummary": "Tujuan Bibo: Maju 3 kotak → Belok Kanan → Maju 2 kotak ke Baterai 🔋",
+      "programSteps": [
+        {
+          "id": "step-1",
+          "label": "Langkah 1: Ulangi 3x [Maju]",
+          "icon": "🔁"
+        },
+        {
+          "id": "step-2",
+          "label": "Langkah 2: Belok Kiri",
+          "icon": "↩️"
+        },
+        {
+          "id": "step-3",
+          "label": "Langkah 3: Ulangi 2x [Maju]",
+          "icon": "🔁"
+        },
+        {
+          "id": "step-4",
+          "label": "Langkah 4: Ambil Baterai",
+          "icon": "🔋"
+        }
+      ],
+      "bugStepId": "step-2",
+      "fixSuggestion": "Ganti 'Belok Kiri' menjadi 'Belok Kanan'!",
+      "explanation": "Jitu, Detektif! Di langkah ke-2 Bibo disuruh Belok Kiri, padahal baterainya ada di sebelah kanan. Dengan menggantinya menjadi Belok Kanan, misi berhasil!"
+    }
+  },
+  {
+    "id": "lvl-b-4",
+    "moduleId": "mod-fase-b-1",
+    "phase": "B",
+    "orderIndex": 4,
+    "title": "Perbaiki Program Bibo!",
+    "type": "grid_puzzle",
+    "instruction": "Program Bibo sudah terpasang, tapi ada 1 blok yang salah! Coba tekan Mulai untuk melihat bug-nya, lalu perbaiki!",
+    "hint": "Setelah maju 3 kotak ke atas, Bibo harus Belok Kanan (bukan Belok Kiri). Ketuk blok yang salah untuk menghapusnya, lalu tambahkan Belok Kanan dan geser ke tengah!",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 5,
+      "commandMode": "relative",
+      "start": {
+        "x": 0,
+        "y": 4,
+        "dir": "N"
+      },
+      "goal": {
+        "x": 3,
+        "y": 1
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 0,
+        "y": 1
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "hole"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": false,
+      "maxBlocks": 8,
+      "debugMode": true,
+      "initialProgram": [
+        {
+          "type": "REPEAT",
+          "count": 3,
+          "action": "FORWARD"
+        },
+        {
+          "type": "TURN_LEFT"
+        },
+        {
+          "type": "REPEAT",
+          "count": 3,
+          "action": "FORWARD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lvl-b-5",
+    "moduleId": "mod-fase-b-2",
+    "phase": "B",
+    "orderIndex": 1,
+    "title": "Jurus Dekomposisi: Pecah Misi Besar!",
+    "type": "lesson",
+    "instruction": "Bagaimana cara menyelesaikan misi robot yang panjang tanpa bingung? Yuk pelajari teknik Dekomposisi!",
+    "hint": "Baca 3 kartu dekomposisi dari Bibo lalu jawab kuis kilatnya.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "b5-c1",
+          "title": "Apa Itu Dekomposisi?",
+          "body": "Dekomposisi berarti memecah masalah besar menjadi beberapa bagian kecil yang jauh lebih gampang dikerjakan satu per satu!",
+          "illustration": "steps",
+          "biboMood": "happy",
+          "callout": "Masalah besar = Bagian 1 + Bagian 2 + Bagian 3."
+        },
+        {
+          "id": "b5-c2",
+          "title": "Pecah Jalur Panjang Jadi Segmen",
+          "body": "Misalnya jalan lurus ke kanan (Bagian 1), lalu belok kanan (Bagian 2), lalu jalan lurus ke bawah (Bagian 3). Setiap segmen lurus bisa diringkas pakai Loop!",
+          "illustration": "loop",
+          "biboMood": "cheering",
+          "callout": "Dekomposisi + Loop = program pendek dan mudah dibaca!"
+        },
+        {
+          "id": "b5-c3",
+          "title": "Hati-Hati Bug Jumlah Ulangi!",
+          "body": "Bug tidak selalu salah belok. Kadang angka pengulangannya kelebihan atau kurang 1 kotak! Hitung kotaknya dengan teliti ya.",
+          "illustration": "bug",
+          "biboMood": "thinking",
+          "callout": "Cek jumlah kotak sebelum memilih 2x, 3x, atau 4x."
+        }
+      ],
+      "quickCheck": {
+        "question": "Jika Bibo menghadapi misi labirin yang panjang, cara terbaik memakai dekomposisi adalah...",
+        "options": [
+          {
+            "id": "dec-1",
+            "label": "Memecah rute menjadi beberapa bagian lurus & belokan",
+            "emoji": "🧩"
+          },
+          {
+            "id": "dec-2",
+            "label": "Menekan semua tombol secara acak",
+            "emoji": "🎲"
+          },
+          {
+            "id": "dec-3",
+            "label": "Langsung menyerah tanpa mencoba",
+            "emoji": "😴"
+          }
+        ],
+        "correctOptionId": "dec-1",
+        "successFeedback": "Cerdas! Memecah misi besar menjadi bagian kecil membuat solusi jauh lebih mudah ditemukan!",
+        "retryFeedback": "Yuk ingat lagi arti dekomposisi: memecah masalah besar jadi bagian-bagian kecil."
+      }
+    }
+  },
+  {
+    "id": "lvl-b-6",
+    "moduleId": "mod-fase-b-2",
+    "phase": "B",
+    "orderIndex": 2,
+    "title": "Tebak Hasil Blok Ulangi!",
+    "type": "quiz",
+    "instruction": "Hitung total langkah Bibo saat menjalankan kombinasi blok Ulangi dan temukan pola gerakannya!",
+    "hint": "Kalikan jumlah pengulangan dengan langkah di dalamnya ya!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "visual_choice",
+      "questions": [
+        {
+          "id": "qb-1",
+          "prompt": "Bibo menjalankan: 'Ulangi 3x [Maju]' lalu 'Maju' 1 kali lagi. Total berapa kotak Bibo melangkah maju?",
+          "visualSequence": [
+            {
+              "label": "Ulangi 3x",
+              "color": "#8B5CF6",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "+ 1 Maju",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "= ?",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "3",
+              "label": "3 kotak",
+              "emoji": "3️⃣"
+            },
+            {
+              "id": "4",
+              "label": "4 kotak",
+              "emoji": "4️⃣"
+            },
+            {
+              "id": "6",
+              "label": "6 kotak",
+              "emoji": "6️⃣"
+            }
+          ],
+          "correctOptionId": "4",
+          "explanation": "Tepat! Ulangi 3x [Maju] = 3 kotak, ditambah 1 kali Maju lagi jadi 4 kotak!"
+        },
+        {
+          "id": "qb-2",
+          "prompt": "Bibo menghadap ke KANAN. Jika Bibo menjalankan 'Belok Kanan' lalu 'Belok Kanan' lagi, sekarang Bibo menghadap ke mana?",
+          "visualSequence": [
+            {
+              "label": "Kanan",
+              "color": "#0EA5E9",
+              "shape": "arrow-right"
+            },
+            {
+              "label": "Belok 1",
+              "color": "#F59E0B",
+              "shape": "arrow-down"
+            },
+            {
+              "label": "Belok 2",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "kiri",
+              "label": "Menghadap Kiri (Balik Arah)",
+              "emoji": "⬅️"
+            },
+            {
+              "id": "atas",
+              "label": "Menghadap Atas",
+              "emoji": "⬆️"
+            },
+            {
+              "id": "kanan",
+              "label": "Tetap Menghadap Kanan",
+              "emoji": "➡️"
+            }
+          ],
+          "correctOptionId": "kiri",
+          "explanation": "Mantap! Kanan → belok kanan jadi Bawah → belok kanan lagi jadi Kiri (berbalik arah)!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lvl-b-7",
+    "moduleId": "mod-fase-b-2",
+    "phase": "B",
+    "orderIndex": 3,
+    "title": "Jalur Siku Pakai 2 Loop",
+    "type": "grid_puzzle",
+    "instruction": "Gunakan dekomposisi! Pecah jalan ke Baterai jadi 2 segmen lurus dengan blok Ulangi dan 1 belokan agar dapat 3 bintang!",
+    "hint": "Bagian 1: Ulangi 4x [Maju] (ambil Baut Emas!). Bagian 2: Belok Kanan. Bagian 3: Ulangi 4x [Maju] ke Baterai!",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 5,
+      "commandMode": "relative",
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 4,
+        "y": 4
+      },
+      "goalKind": "battery",
+      "bonus": {
+        "x": 4,
+        "y": 0
+      },
+      "obstacles": [
+        {
+          "x": 0,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "hole"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": false,
+      "maxBlocks": 10
+    }
+  },
+  {
+    "id": "lvl-b-8",
+    "moduleId": "mod-fase-b-2",
+    "phase": "B",
+    "orderIndex": 4,
+    "title": "Detektif Bug: Kelebihan Langkah Loop!",
+    "type": "grid_puzzle",
+    "instruction": "Awas! Program Bibo sudah terpasang tapi jumlah pengulangannya ada yang kelebihan sehingga menabrak batu! Temukan dan perbaiki!",
+    "hint": "Blok pertama 'Ulangi 4x [Maju]' terlalu jauh karena batu ada di kotak ke-3! Hapus blok pertama lalu ganti jadi 'Ulangi 2x [Maju]' dan geser ke posisi 1.",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 5,
+      "commandMode": "relative",
+      "start": {
+        "x": 0,
+        "y": 4,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 2,
+        "y": 0
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 2,
+        "y": 4
+      },
+      "obstacles": [
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "hole"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": false,
+      "maxBlocks": 8,
+      "debugMode": true,
+      "initialProgram": [
+        {
+          "type": "REPEAT",
+          "count": 4,
+          "action": "FORWARD"
+        },
+        {
+          "type": "TURN_LEFT"
+        },
+        {
+          "type": "REPEAT",
+          "count": 4,
+          "action": "FORWARD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lvl-c-1",
+    "moduleId": "mod-fase-c-1",
+    "phase": "C",
+    "orderIndex": 1,
+    "title": "Logika Jika–Maka (Kondisi)",
+    "type": "lesson",
+    "instruction": "Bagaimana cara robot mengambil keputusan sendiri saat bertemu rintangan? Yuk pelajari blok Kondisi!",
+    "hint": "Pelajari 3 kartu logika pintar, lalu jawab soal cek pemahaman.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "c1-c1",
+          "title": "Sensor Pintar di Depan Bibo",
+          "body": "Robot pintar punya sensor! Sebelum melangkah, Bibo bisa mengecek: 'Apakah di depanku ada batu atau dinding?'",
+          "illustration": "condition",
+          "biboMood": "thinking",
+          "callout": "JIKA depan terhalang → MAKA Belok Kanan!"
+        },
+        {
+          "id": "c1-c2",
+          "title": "Gabungkan Loop + Kondisi",
+          "body": "Saat kita menggabungkan blok Ulangi dengan kondisi 'Jika Batu → Belok Kanan, lalu Maju', Bibo bisa menyusuri belokan labirin secara otomatis!",
+          "illustration": "loop",
+          "biboMood": "cheering",
+          "callout": "Inilah cara kerja robot penyapu lantai pintar di dunia nyata!"
+        },
+        {
+          "id": "c1-c3",
+          "title": "Misi Efisiensi 3 Bintang",
+          "body": "Di Fase C, setiap level punya target jumlah blok ideal (Par). Makin ringkas programmu, makin besar peluangmu meraih 3 bintang penuh!",
+          "illustration": "robot-star",
+          "biboMood": "happy",
+          "callout": "Program singkat + akurat = kode yang efisien!"
+        }
+      ],
+      "quickCheck": {
+        "question": "Bibo menjalankan perintah 'Jika Depan Batu → Belok Kanan'. Jika kotak di depan Bibo KOSONG, apa yang Bibo lakukan?",
+        "options": [
+          {
+            "id": "stay",
+            "label": "Tetap menghadap arah semula (tidak belok)",
+            "emoji": "🤖"
+          },
+          {
+            "id": "turn",
+            "label": "Tetap belok kanan",
+            "emoji": "↪️"
+          },
+          {
+            "id": "stop",
+            "label": "Langsung mati kehabisan baterai",
+            "emoji": "🪫"
+          }
+        ],
+        "correctOptionId": "stay",
+        "successFeedback": "Brilian! Aksi di dalam 'Jika' hanya dijalankan ketika kondisinya benar (ada batu/dinding).",
+        "retryFeedback": "Coba baca lagi syaratnya: Bibo hanya belok JIKA di depannya ada penghalang."
+      }
+    }
+  },
+  {
+    "id": "lvl-c-2",
+    "moduleId": "mod-fase-c-1",
+    "phase": "C",
+    "orderIndex": 2,
+    "title": "Susun Algoritma Robot Cerdas",
+    "type": "quiz",
+    "instruction": "Urutkan langkah-langkah algoritma robot sensor agar Bibo bisa mengecek jalan dan menambah skor dengan benar!",
+    "hint": "Ketuk kartu langkah satu per satu mulai dari langkah pertama (mulai & cek sensor) sampai akhir.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "order_steps",
+      "prompt": "Ketuk 4 kartu di bawah sesuai urutan kerja algoritma robot pengumpul baterai:",
+      "steps": [
+        {
+          "id": "s-sensor",
+          "label": "Cek sensor: apakah depan terhalang batu?",
+          "emoji": "📡"
+        },
+        {
+          "id": "s-turn",
+          "label": "Jika terhalang, belok kanan untuk menghindar",
+          "emoji": "↪️"
+        },
+        {
+          "id": "s-move",
+          "label": "Maju 1 kotak ke depan dengan aman",
+          "emoji": "🚀"
+        },
+        {
+          "id": "s-score",
+          "label": "Jika ketemu baterai, tambah skor +10!",
+          "emoji": "🔋"
+        }
+      ],
+      "correctOrder": [
+        "s-sensor",
+        "s-turn",
+        "s-move",
+        "s-score"
+      ],
+      "explanation": "Sempurna! Robot selalu mengecek sensor dulu, menghindar jika terhalang, baru melangkah maju dan menghitung skor!"
+    }
+  },
+  {
+    "id": "lvl-c-3",
+    "moduleId": "mod-fase-c-1",
+    "phase": "C",
+    "orderIndex": 3,
+    "title": "Labirin Sensor Pabrik Robot",
+    "type": "grid_puzzle",
+    "instruction": "Pandu Bibo melintasi sudut pabrik menuju Baterai di pojok kanan bawah! Gunakan blok Ulangi dan Kondisi 'Jika Batu → Belok Kanan'.",
+    "hint": "Coba susun: Ulangi 5x [Maju], lalu 'Jika Batu → Belok Kanan', lalu Ulangi 5x [Maju]. Atau cukup 2 blok 'Ulangi 5x [Pintar Kanan]'!",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 6,
+      "commandMode": "smart",
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": "E"
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "goalKind": "battery",
+      "bonus": {
+        "x": 5,
+        "y": 0
+      },
+      "obstacles": [
+        {
+          "x": 0,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "hole"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "hole"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": true,
+      "maxBlocks": 10
+    }
+  },
+  {
+    "id": "lvl-c-4",
+    "moduleId": "mod-fase-c-1",
+    "phase": "C",
+    "orderIndex": 4,
+    "title": "Misi Efisiensi: Jalur Keliling",
+    "type": "grid_puzzle",
+    "instruction": "Tantangan Efisiensi! Raih Baut Emas di pojok kanan atas lalu Bintang di pojok kanan bawah hanya dalam 3 blok perintah saja!",
+    "hint": "Pilih pengulangan 5x lalu ketuk 'Ulangi 5x [Pintar Kanan]' sebanyak 3 kali. Bibo akan otomatis belok kanan di setiap sudut!",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 6,
+      "commandMode": "smart",
+      "start": {
+        "x": 0,
+        "y": 5,
+        "dir": "N"
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 5,
+        "y": 0
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "hole"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "hole"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": true,
+      "maxBlocks": 10
+    }
+  },
+  {
+    "id": "lvl-c-5",
+    "moduleId": "mod-fase-c-2",
+    "phase": "C",
+    "orderIndex": 1,
+    "title": "Variabel: Kotak Penyimpan Skor",
+    "type": "lesson",
+    "instruction": "Bagaimana game tahu jumlah bintang dan skor kita? Yuk kenalan dengan Variabel di dunia pemrograman!",
+    "hint": "Baca 3 kartu tentang Variabel lalu jawab cek pemahaman di akhir.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "lesson",
+      "cards": [
+        {
+          "id": "c5-c1",
+          "title": "Apa Itu Variabel?",
+          "body": "Variabel itu seperti kotak berlabel di memori komputer. Misalnya kotak bernama 'skor' yang awalnya berisi angka 0.",
+          "illustration": "variable",
+          "biboMood": "happy",
+          "callout": "Variabel punya NAMA (label) dan NILAI yang bisa berubah."
+        },
+        {
+          "id": "c5-c2",
+          "title": "Nilai Variabel Bisa Diubah!",
+          "body": "Setiap kali Bibo mengambil 1 baterai, program menjalankan: skor = skor + 5. Jadi isi kotak 'skor' terus bertambah!",
+          "illustration": "battery",
+          "biboMood": "cheering",
+          "callout": "Dari 10, tambah 5, isinya berubah menjadi 15!"
+        },
+        {
+          "id": "c5-c3",
+          "title": "Variabel + Kondisi = Game Pintar!",
+          "body": "Game bisa mengecek: 'JIKA skor >= 20, MAKA buka pintu rahasia!' Begitulah cara semua game dan aplikasi bekerja.",
+          "illustration": "condition",
+          "biboMood": "thinking",
+          "callout": "Variabel + Loop + Kondisi adalah 3 jurus utama programmer!"
+        }
+      ],
+      "quickCheck": {
+        "question": "Kotak variabel 'energi' awalnya berisi 10. Bibo mengambil baterai (+5), lalu energi bertambah. Berapa isi 'energi' sekarang?",
+        "options": [
+          {
+            "id": "v-15",
+            "label": "15",
+            "emoji": "🔋"
+          },
+          {
+            "id": "v-5",
+            "label": "5",
+            "emoji": "🪫"
+          },
+          {
+            "id": "v-10",
+            "label": "Tetap 10",
+            "emoji": "📦"
+          }
+        ],
+        "correctOptionId": "v-15",
+        "successFeedback": "Brilian! Nilai variabel 'energi' diperbarui dari 10 menjadi 15!",
+        "retryFeedback": "Coba hitung pelan-pelan ya: nilai awal 10 ditambah 5 sama dengan berapa?"
+      }
+    }
+  },
+  {
+    "id": "lvl-c-6",
+    "moduleId": "mod-fase-c-2",
+    "phase": "C",
+    "orderIndex": 2,
+    "title": "Tantangan Logika Variabel & Skor",
+    "type": "quiz",
+    "instruction": "Lacak perubahan nilai variabel langkah demi langkah seperti komputer sungguhan!",
+    "hint": "Ikuti setiap operasi (+ atau -) sesuai urutan dari awal sampai akhir.",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "visual_choice",
+      "questions": [
+        {
+          "id": "qc-1",
+          "prompt": "Variabel 'skor' dimulai dari 0. Bibo mengambil 3 Baut Emas (masing-masing +5), lalu menyentuh batu (-2). Berapa 'skor' akhir Bibo?",
+          "visualSequence": [
+            {
+              "label": "Awal: 0",
+              "color": "#94A3B8",
+              "shape": "square"
+            },
+            {
+              "label": "3× (+5)",
+              "color": "#F59E0B",
+              "shape": "star"
+            },
+            {
+              "label": "Batu (-2)",
+              "color": "#FB7185",
+              "shape": "triangle"
+            },
+            {
+              "label": "Akhir = ?",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "13",
+              "label": "Skor = 13",
+              "emoji": "🏆"
+            },
+            {
+              "id": "15",
+              "label": "Skor = 15",
+              "emoji": "⭐"
+            },
+            {
+              "id": "17",
+              "label": "Skor = 17",
+              "emoji": "🚀"
+            }
+          ],
+          "correctOptionId": "13",
+          "explanation": "Sempurna! 0 + 5 + 5 + 5 = 15, lalu dikurangi 2 menjadi 13!"
+        },
+        {
+          "id": "qc-2",
+          "prompt": "Aturan pintu robot: 'JIKA baterai >= 2 DAN baut >= 1, MAKA Pintu Terbuka'. Saat ini Bibo punya baterai = 2 dan baut = 0. Apa yang terjadi?",
+          "visualSequence": [
+            {
+              "label": "Baterai: 2",
+              "color": "#10B981",
+              "shape": "circle"
+            },
+            {
+              "label": "Baut: 0",
+              "color": "#FB7185",
+              "shape": "square"
+            },
+            {
+              "label": "Pintu?",
+              "color": "#CBD5E1",
+              "shape": "question"
+            }
+          ],
+          "options": [
+            {
+              "id": "closed",
+              "label": "Pintu tetap tertutup (kurang 1 baut)",
+              "emoji": "🔒"
+            },
+            {
+              "id": "open",
+              "label": "Pintu langsung terbuka",
+              "emoji": "🔓"
+            },
+            {
+              "id": "reset",
+              "label": "Baterai kembali jadi 0",
+              "emoji": "🔄"
+            }
+          ],
+          "correctOptionId": "closed",
+          "explanation": "Tepat sekali! Kata 'DAN' artinya KEDUA syarat harus terpenuhi. Karena baut masih 0, pintu tetap tertutup."
+        }
+      ]
+    }
+  },
+  {
+    "id": "lvl-c-7",
+    "moduleId": "mod-fase-c-2",
+    "phase": "C",
+    "orderIndex": 3,
+    "title": "Detektif Logika: Bug di Sensor Kiri",
+    "type": "quiz",
+    "instruction": "Bibo harus mengelilingi ruangan berlawanan arah jarum jam (selalu belok kiri di sudut), tapi ada 1 blok kondisi yang salah! Temukan bug-nya!",
+    "hint": "Periksa blok mana yang menyuruh Bibo belok kanan padahal rutenya berputar ke kiri!",
+    "parSteps": null,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "quiz",
+      "format": "find_bug",
+      "prompt": "Ketuk 1 blok yang membuat Bibo menabrak tembok di sudut kedua!",
+      "goalSummary": "Rute Bibo: Naik ke pojok kanan atas → Belok Kiri ke pojok kiri atas → Belok Kiri ke pojok kiri bawah ⭐",
+      "programSteps": [
+        {
+          "id": "cb-1",
+          "label": "Langkah 1: Ulangi 5x [Maju]",
+          "icon": "🔁"
+        },
+        {
+          "id": "cb-2",
+          "label": "Langkah 2: Jika Depan Batu → Belok Kiri",
+          "icon": "🛡️"
+        },
+        {
+          "id": "cb-3",
+          "label": "Langkah 3: Ulangi 5x [Maju]",
+          "icon": "🔁"
+        },
+        {
+          "id": "cb-4",
+          "label": "Langkah 4: Jika Depan Batu → Belok Kanan",
+          "icon": "🛡️"
+        },
+        {
+          "id": "cb-5",
+          "label": "Langkah 5: Ulangi 5x [Maju]",
+          "icon": "🔁"
+        }
+      ],
+      "bugStepId": "cb-4",
+      "fixSuggestion": "Ganti Langkah 4 menjadi 'Jika Depan Batu → Belok Kiri' agar Bibo turun ke pojok kiri bawah!",
+      "explanation": "Tajam sekali, Master Logika! Di pojok kiri atas, Bibo menghadap ke kiri. Agar turun ke bawah, Bibo harus Belok Kiri, bukan Belok Kanan!"
+    }
+  },
+  {
+    "id": "lvl-c-8",
+    "moduleId": "mod-fase-c-2",
+    "phase": "C",
+    "orderIndex": 4,
+    "title": "Tantangan Juara: Labirin Sensor Kiri",
+    "type": "grid_puzzle",
+    "instruction": "Ujian Akhir RoboKoding! Pandu Bibo dari pojok kanan bawah melewati Baut Emas di pojok kiri atas menuju Bintang Juara di pojok kiri bawah hanya dalam 3 blok!",
+    "hint": "Pilih pengulangan 5x lalu ketuk 'Ulangi 5x [Pintar Kiri]' sebanyak 3 kali! Bibo akan otomatis belok kiri di setiap sudut!",
+    "parSteps": 3,
+    "isPublished": true,
+    "payloadJson": {
+      "kind": "grid_puzzle",
+      "gridSize": 6,
+      "commandMode": "smart",
+      "start": {
+        "x": 5,
+        "y": 5,
+        "dir": "N"
+      },
+      "goal": {
+        "x": 0,
+        "y": 5
+      },
+      "goalKind": "star",
+      "bonus": {
+        "x": 0,
+        "y": 0
+      },
+      "obstacles": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "hole"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "hole"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "rock"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "rock"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "rock"
+        }
+      ],
+      "allowRepeat": true,
+      "allowConditional": true,
+      "maxBlocks": 10
+    }
+  }
+]
